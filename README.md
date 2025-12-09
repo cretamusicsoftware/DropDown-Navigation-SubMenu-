@@ -11,5 +11,4 @@ A modern, responsive navigation bar with a searchable input, collapsible sidebar
 - Clean UI using Boxicons
 - No external JavaScript libraries required
 
-
-![preview img](/Amazon-Clone-Creta.png)
+![preview img](/Responsive-Drop-Down-Navigation-Menu.png)
