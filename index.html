@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- Created By CodingNepal - www.codingnepalweb.com -->
+<html lang="en" dir="ltr">
+  <head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Page title -->
+    <title>Responsive Drop Down Navu</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Boxicons CDN for icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Makes layout responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <!-- Navigation wrapper -->
+    <nav>
+      <!-- Main navbar container -->
+      <div class="navbar">
+        <!-- Menu icon (used for mobile toggle) -->
+        <i class="bx bx-menu"></i>
+
+        <!-- Website logo -->
+        <div class="logo">
+          <a href="#">BIZZ.</a>
+        </div>
+
+        <!-- Navigation links container -->
+        <div class="nav-links">
+          <!-- Sidebar logo (visible in mobile view) -->
+          <div class="sidebar-logo">
+            <span class="logo-name">BIZZ.</span>
+            <!-- Close icon for sidebar -->
+            <i class="bx bx-x"></i>
+          </div>
+
+          <!-- Main navigation list -->
+          <ul class="links">
+            <!-- Single navigation link -->
+            <li><a href="#">HOME</a></li>
+
+            <!-- Dropdown menu: HTML & CSS -->
+            <li>
+              <a href="#">HTML & CSS</a>
+              <!-- Dropdown arrow -->
+              <i class="bx bxs-chevron-down htmlcss-arrow arrow"></i>
+
+              <!-- Sub-menu -->
+              <ul class="htmlCss-sub-menu sub-menu">
+                <li><a href="#">Web Design</a></li>
+                <li><a href="#">Login Forms</a></li>
+                <li><a href="#">Card Design</a></li>
+
+                <!-- Nested "More" dropdown -->
+                <li class="more">
+                  <span>
+                    <a href="#">More</a>
+                    <i class="bx bxs-chevron-right arrow more-arrow"></i>
+                  </span>
+
+                  <!-- Nested sub-menu -->
+                  <ul class="more-sub-menu sub-menu">
+                    <li><a href="#">Neumorphism</a></li>
+                    <li><a href="#">Pre-loader</a></li>
+                    <li><a href="#">Glassmorphism</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Dropdown menu: JavaScript -->
+            <li>
+              <a href="#">JAVASCRIPT</a>
+              <i class="bx bxs-chevron-down js-arrow arrow"></i>
+
+              <!-- JavaScript sub-menu -->
+              <ul class="js-sub-menu sub-menu">
+                <li><a href="#">Dynamic Clock</a></li>
+                <li><a href="#">Form Validation</a></li>
+                <li><a href="#">Card Slider</a></li>
+                <li><a href="#">Complete Website</a></li>
+              </ul>
+            </li>
+
+            <!-- Standard navigation links -->
+            <li><a href="#">ABOUT US</a></li>
+            <li><a href="#">CONTACT US</a></li>
+          </ul>
+        </div>
+
+        <!-- Search box section -->
+        <div class="search-box">
+          <i class="bx bx-search"></i>
+
+          <!-- Search input field -->
+          <div class="input-box">
+            <input type="text" placeholder="Search..." />
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- JavaScript functionality for dropdowns and sidebar -->
+    <script src="script.js"></script>
+  </body>
+</html>
